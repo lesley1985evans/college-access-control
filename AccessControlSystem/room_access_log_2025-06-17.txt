@@ -1,0 +1,7 @@
+2025-06-17 17:50:22 | Lesley [001] | KS225 | Student | ACCESS DENIED | State: EMERGENCY
+2025-06-17 17:50:54 | Rusty [002] | KS225 | EmergencyResponder | ACCESS GRANTED | State: EMERGENCY
+2025-06-17 20:09:33 | Lesley [001] | KS225 | Student | ACCESS GRANTED | State: NORMAL
+2025-06-17 20:09:38 | Lesley [001] | KS225 | Student | ACCESS GRANTED | State: NORMAL
+2025-06-17 20:09:42 | Lesley [001] | KS125 | Student | ACCESS DENIED | State: NORMAL
+2025-06-17 20:09:47 | Amy [003] | KS125 | Cleaner | ACCESS DENIED | State: NORMAL
+2025-06-17 20:09:53 | Amy [003] | KS125 | Cleaner | ACCESS DENIED | State: NORMAL

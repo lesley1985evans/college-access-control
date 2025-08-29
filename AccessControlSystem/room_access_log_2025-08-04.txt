@@ -1,0 +1,4 @@
+2025-08-04 12:31:22 | Unknown User [Unknown Card] | Unknown Room | Unknown | ACCESS DENIED | State: NORMAL
+2025-08-04 13:30:42 | Lesley [1] | KS225 | Student | ACCESS GRANTED | State: NORMAL
+2025-08-04 13:31:00 | Lesley [1] | KS225 | Student | ACCESS DENIED | State: EMERGENCY
+2025-08-04 13:33:24 | Lesley [1] | KS225 | Student | ACCESS GRANTED | State: NORMAL

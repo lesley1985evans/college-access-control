@@ -1,0 +1,2 @@
+2025-07-14 12:31:45 | Gary [1] | KS111 | Student | ACCESS GRANTED | State: NORMAL
+2025-07-14 12:32:00 | Gary [1] | KS111 | Student | ACCESS DENIED | State: EMERGENCY
